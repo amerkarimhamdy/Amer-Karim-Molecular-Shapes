@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-molecular-shapes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Molecular shapes by Amer Karim: the VSEPR shape and bond angle from the electron pairs, the hybridisation, and whether a bond and a molecule are polar",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
